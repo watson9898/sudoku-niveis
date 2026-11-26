@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Grade 3x3 com bordas grossas e um "9" no centro. Área segura: 33..75 de 108 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,32h44v44h-44z" />
+    <path android:fillColor="#00000000" android:strokeColor="#1F4FD1" android:strokeWidth="1.2"
+        android:pathData="M46.67,32v44M61.33,32v44M32,46.67h44M32,61.33h44" />
+    <path android:fillColor="#00000000" android:strokeColor="#0B1F5C" android:strokeWidth="3"
+        android:pathData="M33.5,33.5h41v41h-41z" />
+    <path android:fillColor="#1F4FD1"
+        android:pathData="M48.5,48.5h11v11h-11z" />
+    <path android:fillColor="#0B1F5C"
+        android:pathData="M37,36h5v5h-5zM66,66h5v5h-5zM66,36h5v5h-5zM37,66h5v5h-5z" />
+</vector>

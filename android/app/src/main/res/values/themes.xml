@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku Níveis</string>
+    <style name="Theme.Sudoku" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/janela</item>
+    </style>
+    <color name="janela">#F4F6FB</color>
+    <color name="icone_fundo">#1F4FD1</color>
+</resources>
