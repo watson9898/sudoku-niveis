@@ -2,6 +2,12 @@
 
 App Android nativo (Kotlin + Jetpack Compose) de sudoku com progressão por níveis.
 
+## Baixar e instalar
+
+O instalador pronto (APK) fica na página **Releases** deste repositório: abra a versão mais recente e baixe o arquivo `SudokuNiveis-<versão>.apk` no celular Android (8.0 ou mais novo). Ao abrir, permita "instalar apps desconhecidos" para o navegador ou gerenciador de arquivos.
+
+Para atualizar, instale o APK novo por cima: o progresso salvo é mantido.
+
 ## Modos
 
 - **Clássico 9×9**: 100 níveis × 10 jogos = 1000 jogos. Começa com 45 pistas e chega a 23 no nível 100.
