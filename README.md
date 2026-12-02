@@ -1,12 +1,22 @@
 # Sudoku Níveis
 
-App Android nativo (Kotlin + Jetpack Compose) de sudoku com progressão por níveis.
+Sudoku com progressão por níveis: app Android nativo (Kotlin + Jetpack Compose) e versão web instalável no iPhone.
 
 ## Baixar e instalar
 
 O instalador pronto (APK) fica na página **Releases** deste repositório: abra a versão mais recente e baixe o arquivo `SudokuNiveis_v<versão>.apk` no celular Android (8.0 ou mais novo). Ao abrir, permita "instalar apps desconhecidos" para o navegador ou gerenciador de arquivos.
 
 Para atualizar, instale o APK novo por cima: o progresso salvo é mantido.
+
+## Versão web (iPhone, Android e computador)
+
+Link: https://sudoku-niveis.app-rotina.workers.dev
+
+- **iPhone (Safari):** abrir o link → Compartilhar → Adicionar à Tela de Início.
+- **Android (Chrome):** abrir o link → 3 pontinhos → Instalar aplicativo (ou usar o APK).
+- Mesmos modos, níveis, pontuação, histórico, sequência e sugestões. Funciona sem internet e salva o progresso no aparelho.
+- Diferenças: sem lembrete diário (o navegador do iPhone não agenda notificações) e os tabuleiros não são idênticos aos do APK (mesmas regras, outro gerador de números).
+- Publicar: `npx wrangler deploy` (publica `web/`; subir `VERSION` em `web/sw.js` a cada mudança).
 
 ## Modos
 
@@ -42,4 +52,4 @@ Os testes (`AllGamesTest`) geram e jogam até a vitória todos os 1400 tabuleiro
 
 - `android/app/src/main/java/br/com/sudokuniveis/core/`: motor (gerador/resolvedor genérico, partida, progresso, lembrete)
 - `android/app/src/main/java/br/com/sudokuniveis/ui/`: telas em Compose
-- `index.html`, `style.css`, `game.js`: versão web original (primeira versão do jogo)
+- `web/`: versão web (HTML/JS puro): `engine.js` (gerador, resolvedor, partida) e `app.js` (telas)

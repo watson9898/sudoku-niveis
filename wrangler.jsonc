@@ -1,0 +1,5 @@
+{
+  "name": "sudoku-niveis",
+  "compatibility_date": "2026-11-27",
+  "assets": { "directory": "./web", "not_found_handling": "single-page-application" }
+}
