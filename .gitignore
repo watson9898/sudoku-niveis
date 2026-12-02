@@ -17,3 +17,9 @@ android/captures/
 Thumbs.db
 # Cloudflare
 .wrangler/
+CLAUDE.md
+historico/
+.claude/
+*.lnk
+_planejamento_local/
+_referencias_locais/
